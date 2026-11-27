@@ -1,0 +1,22 @@
+{
+  "J3_status": "HOLD",
+  "J3_unchanged": true,
+  "any_listed_volume_fits_smallest_complete_snapshot": false,
+  "bondi_files_currently_recovered": 3,
+  "full_file_byte_budget": {
+    "BH_Bondi_release_product": 27505056,
+    "full_snapshot": 793683094160,
+    "ordinary_CAESAR_catalogue": 6382845089,
+    "total_bytes": 800093444305
+  },
+  "inventory_basis": "Frozen nine-object inventory; remote sizes not refreshed",
+  "next_requirement": "Qualify complete snapshot/catalogue custody under frozen J3, or prospectively register a distinct bounded-source method. Partial hashes must not be labeled full-file hashes.",
+  "physical_disk_note": "WSL virtual filesystem capacity is not Windows backing-volume free capacity.",
+  "physical_volume_free_bytes_at_run": {
+    "/mnt/c": 100187766784,
+    "/mnt/f": 17496408064,
+    "/mnt/g": 44938428416
+  },
+  "real_identifier_values_decoded": 0,
+  "snapshot_and_catalogue_whole_file_references_in_frozen_inventory": 0
+}

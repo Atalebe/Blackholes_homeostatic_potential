@@ -8,6 +8,10 @@ The archival manuscript-supporting snapshot corresponds to Git tag:
 
 bh-homeostasis-manuscript-snapshot-2026-05-29-v2
 
+## Active continuation
+
+The 27 November 2026 [black-hole continuation report](continuation/BLACK_HOLE_TAKEOVER_REPORT_2026-11-27.md) records recovered exact SIMBA product custody and scoped P2/P3 adoption. The identifier/host bridge and scientific-readiness gates remain HOLD. See the [current state and no-exit replay](continuation/README.md).
+
 ## Scope of the archived snapshot
 
 The repository preserves the code, configurations, frozen manuscript-supporting tables, and figure files used for:

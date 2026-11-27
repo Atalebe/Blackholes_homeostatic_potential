@@ -1,0 +1,42 @@
+{
+  "Mdot_bondi": {
+    "meaning": "Bondi-mode accretion only",
+    "stored_unit": "solar masses per year",
+    "unit_factor": 1
+  },
+  "P3_scope": "Only the named two fields and inherited exact-run cosmology; not blanket unit authority for other fields.",
+  "a": {
+    "constant_time_multiplier_allowed": false,
+    "equals_snapshot_header_assumed": false,
+    "meaning": "dimensionless individual-record expansion factor",
+    "snapshot_association_retained": true
+  },
+  "authors_attested_exact_hashes": false,
+  "basis": "The source authors define the named product family. Current whole-file equality and the original acquisition URLs bind these exact products to that family. Applicability is the present review's inference; authors did not attest the hashes.",
+  "new_memory_result": false,
+  "not_established": [
+    "Exact release writer implementation",
+    "BH_Mass and total Mdot units",
+    "Eddington-normalized coordinate",
+    "Meaning of released /ID or persistence across snapshots",
+    "Real ID to CAESAR host crosswalk",
+    "Non-Markovian memory or HRSM M"
+  ],
+  "scope": {
+    "fields": [
+      "/Mdot_bondi",
+      "/a"
+    ],
+    "run": "m100n1024/s50"
+  },
+  "scoped_gate_state": {
+    "J3": "HOLD",
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS",
+    "P3_C1": "PASS",
+    "P3_C2": "PASS",
+    "P4": "HOLD",
+    "P6": "HOLD"
+  }
+}

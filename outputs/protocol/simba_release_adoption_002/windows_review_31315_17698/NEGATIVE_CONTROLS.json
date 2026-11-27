@@ -1,0 +1,22 @@
+{
+  "cases": [
+    "valid_pinned_schema",
+    "missing_record_epoch",
+    "unequal_record_count",
+    "changed_identifier_storage_type",
+    "ambiguous_schema",
+    "valid_canonical_receipt",
+    "changed_receipt_content",
+    "changed_receipt_reference",
+    "valid_complete_manifest",
+    "tampered_evidence_bytes",
+    "manifest_parent_escape",
+    "manifest_absolute_escape",
+    "duplicate_manifest_path",
+    "missing_manifest_member",
+    "empty_manifest",
+    "duplicate_json_key",
+    "nonfinite_json"
+  ],
+  "passed": 17
+}

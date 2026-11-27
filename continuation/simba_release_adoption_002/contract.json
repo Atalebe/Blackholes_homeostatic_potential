@@ -1,0 +1,131 @@
+{
+  "schema": "bh.simba.release-adoption.v2",
+  "stage": "BH-SIMBA-RELEASE-ADOPTION-002",
+  "date": "2026-11-27",
+  "scope": {
+    "run": "m100n1024/s50",
+    "fields": [
+      "/Mdot_bondi",
+      "/a"
+    ]
+  },
+  "products": [
+    {
+      "snapshot": 39,
+      "filename": "BH_Bondi_m100n1024_039.hdf5",
+      "bytes": 2365632,
+      "sha256": "31830daeb82bfe6c470831dbd20db21f8721d236159df4832188af44fc900de2",
+      "rows": 8652,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_039.hdf5"
+    },
+    {
+      "snapshot": 95,
+      "filename": "BH_Bondi_m100n1024_095.hdf5",
+      "bytes": 10001488,
+      "sha256": "53e018e15468631e9ec19a1adf1563a9111fab3a045d36228e44ef71ffc3c42f",
+      "rows": 36725,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_095.hdf5"
+    },
+    {
+      "snapshot": 151,
+      "filename": "BH_Bondi_m100n1024_151.hdf5",
+      "bytes": 15137936,
+      "sha256": "02f297f3e9d64ea33b9c65cf2b9e9f6be07c0dfcae5d91c0476edd6d90716e83",
+      "rows": 55609,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_151.hdf5"
+    }
+  ],
+  "parent_sources": [
+    {
+      "key": "phase1",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001/PREREGISTRATION_v1_0_0.json",
+      "sha256": "6accbe0d3e3cc24285e36be9f5f088b92c8fae044cce98edc354db3b5ac7546e"
+    },
+    {
+      "key": "field_rule",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_p2p3_source_authority_001/PREREGISTRATION_v1_0_0.json",
+      "sha256": "08661f7f8b0dc32504fe27e372b9fa1f753fba0fdcccb0f4dcfafe2c1518bca1"
+    },
+    {
+      "key": "cosmology",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_p2p3_captured_evidence_adjudication_001/ADJUDICATION_v1_0_0.json",
+      "sha256": "cf60051a7cf1c4de5f94367550cc00fd6b6daec57e0c01f66e7630cbd986c3c8"
+    },
+    {
+      "key": "correspondence_reassessment",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_correspondence_evidence_update_001/REASSESSMENT.json",
+      "sha256": "15220fcafa36f3a5e448d9ca87d72d70acee1882975f8e01d015f0ba653ba213"
+    },
+    {
+      "key": "correspondence_claim_map",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_correspondence_evidence_update_001/intake_source/CLAIM_MAP.json",
+      "sha256": "cca06b8206f76f131701af988d811ef9c2c05fe7417216a505ff995799b2cf31"
+    },
+    {
+      "key": "correspondence_manifest",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_correspondence_evidence_update_001/MANIFEST.sha256",
+      "sha256": "de5b6fb6f7bace25cd99827afd1ade79fef9ab75278cb33b55a7a3936010c2f7"
+    },
+    {
+      "key": "last_result",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_audit0006_followthrough_001/RESULT.json",
+      "sha256": "ba8a03131c7bd0691d64b1ad2de10ba92b1688cd5b0437a332e563d44eac7ad9"
+    },
+    {
+      "key": "j3_plan",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_p4_j3_identifier_bridge_001/PREREGISTRATION_v1_0_0.json",
+      "sha256": "bd61d2c3106ec3b6f3dbf1a4f62b3e2fa5fb591217c62ee73b92669818a8df2e"
+    },
+    {
+      "key": "nine_objects",
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_audit0006_followthrough_001/source/evidence/FROZEN_NINE_OBJECTS.json",
+      "sha256": "ecf7e02218a7b8f08e1c1369bb5376e1b1af57c468a9eae0482277e762e5d3ca"
+    }
+  ],
+  "custody_manifest_sha256": "859956aa92952e30bb04d21349c7340e9e3858d8c747ad71f71b9a60a95a294d",
+  "custody_receipt_sha256": "58eeb0ad1782575bfa50eeb8ef025f40a8ccef067478dc09116bf0319c256fc0",
+  "expected_start_head": "1d94e1dbe9ea6239fc0345435fe54ce323706ec1",
+  "protected_modified_files": {
+    "paper/manuscript_snapshot/main.tex": "9647c0ffac9520c35f9c55d3f606aef7175df199f0c2b07f2f2c508085716719",
+    "src/obs/29_extract_manga_maps_features.py": "2cf5c03aa8b99c03dddb771cb3c22288df079296cd531faeead823f195ada927"
+  },
+  "required_gates": [
+    "01_scope_contract",
+    "02_parent_source_integrity",
+    "03_origin_custody_receipt",
+    "04_three_whole_file_hashes",
+    "05_pinned_metadata_and_signature",
+    "06_correspondence_evidence",
+    "07_original_rules_and_cosmology",
+    "08_scoped_gate_adoption",
+    "09_negative_controls",
+    "10_j3_custody_boundary",
+    "11_protected_state_preservation"
+  ],
+  "default_custody_root": "/mnt/f/BH_SIMBA/real_data_custody/BH_SIMBA_REAL_DATA_DIAGNOSTIC_001/acquisition_001",
+  "schema_validation_rule": "Exact current whole-file byte equality preserves the original HDF5 metadata inventory; no new HDF5 dataset decode is claimed.",
+  "adoption_basis": "The source authors define the named product family. Current whole-file equality and the original acquisition URLs bind these exact products to that family. Applicability is the present review's inference; authors did not attest the hashes.",
+  "authority": "User requested takeover and advancement of the black-hole simulation branch on 2026-11-27. This stage applies the already accepted authoritative-schema route to recovered exact products.",
+  "state_after": {
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3_C1": "PASS",
+    "P3_C2": "PASS",
+    "P3": "PASS",
+    "J3": "HOLD",
+    "P4": "HOLD",
+    "P6": "HOLD"
+  },
+  "not_established": [
+    "Exact release writer implementation",
+    "BH_Mass and total Mdot units",
+    "Eddington-normalized coordinate",
+    "Meaning of released /ID or persistence across snapshots",
+    "Real ID to CAESAR host crosswalk",
+    "Non-Markovian memory or HRSM M"
+  ],
+  "no_scientific_value_decode": true,
+  "no_real_identifier_decode": true,
+  "no_network": true,
+  "logbook_rule": "Append one provenance/engineering entry only after all bundle gates and independent review pass. Never present this as scientific Entry 128."
+}

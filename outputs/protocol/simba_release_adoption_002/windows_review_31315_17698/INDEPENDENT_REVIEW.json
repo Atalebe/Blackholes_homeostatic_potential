@@ -1,0 +1,30 @@
+{
+  "limitation": "Independent receipt/contract consistency review; data-file rehashing remains the adoption runner's recorded work.",
+  "parent_source_declarations_checked": 9,
+  "products_verified_against_independent_pins": 3,
+  "reviewer_input_files_opened": 2,
+  "reviewer_network_requests": 0,
+  "reviewer_private_messages_opened": 0,
+  "reviewer_scientific_payload_values_read": 0,
+  "scope": {
+    "fields": [
+      "/Mdot_bondi",
+      "/a"
+    ],
+    "run": "m100n1024/s50"
+  },
+  "scoped_gate_state": {
+    "J3": "HOLD",
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS",
+    "P3_C1": "PASS",
+    "P3_C2": "PASS",
+    "P4": "HOLD",
+    "P6": "HOLD"
+  },
+  "status": "PASS_INDEPENDENT_SCOPED_ADOPTION_REVIEW",
+  "technical_gates_checked": 11,
+  "total_bytes": 27505056,
+  "total_rows": 100986
+}

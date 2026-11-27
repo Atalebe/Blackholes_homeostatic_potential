@@ -1,0 +1,33 @@
+{
+  "cases": [
+    "valid_scoped_receipts_accepted",
+    "wrong_current_digest",
+    "jointly_rewritten_reference_digest",
+    "wrong_row_count",
+    "wrong_aggregate_row_count",
+    "same_total_wrong_distribution",
+    "accidentally_cleared_J3_hold",
+    "accidentally_cleared_P6_hold",
+    "report_scope_expansion",
+    "joint_scope_expansion",
+    "skipped_gate",
+    "unpassed_gate",
+    "boolean_gate_pass",
+    "vacuous_empty_gate_contract",
+    "scientific_value_read",
+    "identifier_value_read",
+    "false_boolean_counter",
+    "scientific_model_run",
+    "network_request",
+    "protected_state_changed",
+    "duplicate_product",
+    "wrong_origin",
+    "wrong_file_size",
+    "missing_metadata_verdict",
+    "duplicate_json_keys_rejected",
+    "nonfinite_json_literals_rejected"
+  ],
+  "fixtures_only": true,
+  "status": "PASS_INDEPENDENT_REVIEW_SELFTEST",
+  "tests_passed": 26
+}

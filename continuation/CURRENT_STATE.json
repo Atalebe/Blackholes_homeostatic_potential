@@ -1,0 +1,43 @@
+{
+  "authoritative_result": {
+    "path": "outputs/protocol/simba_release_adoption_002/certifying_20261127/RESULT.json",
+    "sha256": "231bbf1dbef460998d0bbf0d9c3c16d1e1bb1151b66ac287b2100c018484d766"
+  },
+  "base_commit": "1d94e1dbe9ea6239fc0345435fe54ce323706ec1",
+  "current_report": "continuation/BLACK_HOLE_TAKEOVER_REPORT_2026-11-27.md",
+  "date": "2026-11-27",
+  "historical_adjudications_preserved": true,
+  "independent_review": {
+    "path": "outputs/protocol/simba_release_adoption_002/certifying_20261127/INDEPENDENT_REVIEW.json",
+    "sha256": "fe9c22365f5377d0b8556dc9dd354d3c3ffa30f848e95451d679d5a9c775f8ea"
+  },
+  "next_gate": "J3 exact identifier-only host bridge after qualified source custody",
+  "original_rules_unchanged": true,
+  "private_correspondence_published": false,
+  "report_sha256": "9a0e5dd9e1fd82501cdd51b41abdc6149e984206c8063f25abf2ecb359debabc",
+  "schema": "bh.simba.current-continuation-state.v1",
+  "scientific_memory_claim": "NOT_TESTED_BY_THIS_STAGE",
+  "scope": {
+    "fields": [
+      "/Mdot_bondi",
+      "/a"
+    ],
+    "run": "m100n1024/s50"
+  },
+  "scoped_gate_state": {
+    "J3": "HOLD",
+    "P1": "PASS",
+    "P2": "PASS",
+    "P3": "PASS",
+    "P3_C1": "PASS",
+    "P3_C2": "PASS",
+    "P4": "HOLD",
+    "P6": "HOLD"
+  },
+  "stage": "BH-SIMBA-RELEASE-ADOPTION-002",
+  "windows_verification": {
+    "path": "outputs/protocol/simba_release_adoption_002/windows_review_31315_17698/RESULT.json",
+    "sha256": "b14f0e33393b918bf09720c591498242c2df8f8e37557a9380e6180cb88cfb71",
+    "status": "PASS_EXACT_RELEASE_RECOVERED_SCOPED_P2_P3_ADOPTED_J3_P4_P6_HOLD"
+  }
+}
