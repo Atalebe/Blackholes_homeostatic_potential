@@ -1,0 +1,41 @@
+test_byte_budget_preflight (test_range_transport.RangeTransportTests.test_byte_budget_preflight) ... ok
+test_cached_byte_rechecked_each_read (test_range_transport.RangeTransportTests.test_cached_byte_rechecked_each_read) ... ok
+test_cached_byte_tampering (test_range_transport.RangeTransportTests.test_cached_byte_tampering) ... ok
+test_changed_etag_refused (test_range_transport.RangeTransportTests.test_changed_etag_refused) ... ok
+test_changed_modified_refused (test_range_transport.RangeTransportTests.test_changed_modified_refused) ... ok
+test_changed_source_tuple (test_range_transport.RangeTransportTests.test_changed_source_tuple) ... ok
+test_duplicate_etag_refused (test_range_transport.RangeTransportTests.test_duplicate_etag_refused) ... ok
+test_duplicate_page_offset (test_range_transport.RangeTransportTests.test_duplicate_page_offset) ... ok
+test_encoding_refused (test_range_transport.RangeTransportTests.test_encoding_refused) ... ok
+test_exact_range_and_condition_headers (test_range_transport.RangeTransportTests.test_exact_range_and_condition_headers) ... ok
+test_exact_registered_http_origin (test_range_transport.RangeTransportTests.test_exact_registered_http_origin) ... ok
+test_fabricated_response_receipt (test_range_transport.RangeTransportTests.test_fabricated_response_receipt) ... ok
+test_failed_session_not_retried (test_range_transport.RangeTransportTests.test_failed_session_not_retried) ... ok
+test_full200_refused (test_range_transport.RangeTransportTests.test_full200_refused) ... ok
+test_full_read_and_short_final_page (test_range_transport.RangeTransportTests.test_full_read_and_short_final_page) ... ok
+test_http_default_refused (test_range_transport.RangeTransportTests.test_http_default_refused) ... ok
+test_http_tls_claim_tampering (test_range_transport.RangeTransportTests.test_http_tls_claim_tampering) ... ok
+test_huge_read_does_not_allocate_or_fetch (test_range_transport.RangeTransportTests.test_huge_read_does_not_allocate_or_fetch) ... ok
+test_long_length_refused (test_range_transport.RangeTransportTests.test_long_length_refused) ... ok
+test_manifest_checksum_tamper (test_range_transport.RangeTransportTests.test_manifest_checksum_tamper) ... ok
+test_missing_etag_refused (test_range_transport.RangeTransportTests.test_missing_etag_refused) ... ok
+test_missing_length_refused (test_range_transport.RangeTransportTests.test_missing_length_refused) ... ok
+test_missing_offline_manifest (test_range_transport.RangeTransportTests.test_missing_offline_manifest) ... ok
+test_offline_replay_without_network (test_range_transport.RangeTransportTests.test_offline_replay_without_network) ... ok
+test_other_http_origin_refused (test_range_transport.RangeTransportTests.test_other_http_origin_refused) ... ok
+test_readinto_and_seek_origins (test_range_transport.RangeTransportTests.test_readinto_and_seek_origins) ... ok
+test_redirect_refused (test_range_transport.RangeTransportTests.test_redirect_refused) ... ok
+test_request_budget_preflight (test_range_transport.RangeTransportTests.test_request_budget_preflight) ... ok
+test_short_body_refused (test_range_transport.RangeTransportTests.test_short_body_refused) ... ok
+test_transfer_encoding_refused (test_range_transport.RangeTransportTests.test_transfer_encoding_refused) ... ok
+test_unsafe_cache_filename (test_range_transport.RangeTransportTests.test_unsafe_cache_filename) ... ok
+test_url_credentials_query_fragment_refused (test_range_transport.RangeTransportTests.test_url_credentials_query_fragment_refused) ... ok
+test_weak_etag_response_refused (test_range_transport.RangeTransportTests.test_weak_etag_response_refused) ... ok
+test_weak_initial_etag_refused (test_range_transport.RangeTransportTests.test_weak_initial_etag_refused) ... ok
+test_wrong_range_refused (test_range_transport.RangeTransportTests.test_wrong_range_refused) ... ok
+test_wrong_total_refused (test_range_transport.RangeTransportTests.test_wrong_total_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 1.138s
+
+OK

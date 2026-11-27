@@ -1,0 +1,149 @@
+{
+  "schema": "bh.simba.j3r.compact-custody.v1",
+  "stage": "BH-SIMBA-J3R-003",
+  "date": "2026-11-27",
+  "base_commit": "979a44cda9a35b3f9ac7b421d7817929c0b9cb71",
+  "purpose": "Complete allowlisted identity datasets, exact unchanged crosswalk, partial-source provenance.",
+  "original_J3_full_file_contract_changed": false,
+  "original_J3_state": "HOLD",
+  "P4_state": "HOLD",
+  "P6_state": "HOLD",
+  "environment": {
+    "python_major_minor": "3.12",
+    "h5py": "3.16.0",
+    "numpy": "2.5.5",
+    "hdf5": "2.0.0"
+  },
+  "remote_sources": [
+    {
+      "snapshot": 39,
+      "role": "ordinary_CAESAR_catalogue",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_039.hdf5",
+      "content_length": 842729013,
+      "etag": "\"323b0635-5ce665a35e9c0\"",
+      "last_modified": "Fri, 15 Oct 2021 16:04:39 GMT"
+    },
+    {
+      "snapshot": 39,
+      "role": "full_snapshot",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/snapshots/snap_m100n1024_039.hdf5",
+      "content_length": 266211587062,
+      "etag": "\"3dfb7273f6-5a3d6e58b6540\"",
+      "last_modified": "Wed, 22 Apr 2020 01:17:33 GMT"
+    },
+    {
+      "snapshot": 95,
+      "role": "ordinary_CAESAR_catalogue",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_095.hdf5",
+      "content_length": 2712071617,
+      "etag": "\"a1a6edc1-5ce335850edb9\"",
+      "last_modified": "Wed, 13 Oct 2021 03:13:23 GMT"
+    },
+    {
+      "snapshot": 95,
+      "role": "full_snapshot",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/snapshots/snap_m100n1024_095.hdf5",
+      "content_length": 264578962708,
+      "etag": "\"3d9a229514-5a3e38497d540\"",
+      "last_modified": "Wed, 22 Apr 2020 16:21:01 GMT"
+    },
+    {
+      "snapshot": 151,
+      "role": "ordinary_CAESAR_catalogue",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_151.hdf5",
+      "content_length": 2828044459,
+      "etag": "\"a89088ab-5ce2522438abe\"",
+      "last_modified": "Tue, 12 Oct 2021 10:16:07 GMT"
+    },
+    {
+      "snapshot": 151,
+      "role": "full_snapshot",
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/snapshots/snap_m100n1024_151.hdf5",
+      "content_length": 262892544390,
+      "etag": "\"3d359de186-5bea8d08b843b\"",
+      "last_modified": "Mon, 29 Mar 2021 08:39:06 GMT"
+    }
+  ],
+  "local_products": [
+    {
+      "snapshot": 39,
+      "filename": "BH_Bondi_m100n1024_039.hdf5",
+      "bytes": 2365632,
+      "sha256": "31830daeb82bfe6c470831dbd20db21f8721d236159df4832188af44fc900de2",
+      "rows": 8652,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_039.hdf5"
+    },
+    {
+      "snapshot": 95,
+      "filename": "BH_Bondi_m100n1024_095.hdf5",
+      "bytes": 10001488,
+      "sha256": "53e018e15468631e9ec19a1adf1563a9111fab3a045d36228e44ef71ffc3c42f",
+      "rows": 36725,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_095.hdf5"
+    },
+    {
+      "snapshot": 151,
+      "filename": "BH_Bondi_m100n1024_151.hdf5",
+      "bytes": 15137936,
+      "sha256": "02f297f3e9d64ea33b9c65cf2b9e9f6be07c0dfcae5d91c0476edd6d90716e83",
+      "rows": 55609,
+      "source_url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/BH_Bondi_m100n1024_151.hdf5"
+    }
+  ],
+  "local_custody_root": "/mnt/f/BH_SIMBA/real_data_custody/BH_SIMBA_REAL_DATA_DIAGNOSTIC_001/acquisition_001",
+  "protected_modified_files": {
+    "paper/manuscript_snapshot/main.tex": "9647c0ffac9520c35f9c55d3f606aef7175df199f0c2b07f2f2c508085716719",
+    "src/obs/29_extract_manga_maps_features.py": "2cf5c03aa8b99c03dddb771cb3c22288df079296cd531faeead823f195ada927"
+  },
+  "parent_sources": [
+    {
+      "path": "outputs/protocol/simba_release_adoption_002/certifying_20261127/RESULT.json",
+      "sha256": "231bbf1dbef460998d0bbf0d9c3c16d1e1bb1151b66ac287b2100c018484d766"
+    },
+    {
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_p4_j3_identifier_bridge_001/PREREGISTRATION_v1_0_0.json",
+      "sha256": "bd61d2c3106ec3b6f3dbf1a4f62b3e2fa5fb591217c62ee73b92669818a8df2e"
+    },
+    {
+      "path": "outputs/protocol/simba_real_data_diagnostic_001_audit0006_followthrough_001/source/evidence/FROZEN_NINE_OBJECTS.json",
+      "sha256": "ecf7e02218a7b8f08e1c1369bb5376e1b1af57c468a9eae0482277e762e5d3ca"
+    }
+  ],
+  "transport": {
+    "allowed_http_origin": "http://simba.roe.ac.uk",
+    "scheme_claim": "Original registered HTTP URLs; transport unauthenticated. HTTPS attempt timed out. No TLS verification bypass.",
+    "page_bytes": 65536,
+    "max_requests_per_object": 512,
+    "max_bytes_per_object": 67108864,
+    "max_total_bytes": 402653184,
+    "request_timeout_seconds": 20,
+    "stage_wall_limit_seconds": 600,
+    "retry": false,
+    "full_source_sha256_claimed": false
+  },
+  "decode": {
+    "max_elements_per_dataset": 10000000,
+    "max_decoded_bytes_per_source": 134217728,
+    "block_elements": 262144,
+    "only_fields": "hdf5_guard.FIELDS",
+    "other_scientific_dataset_decodes": 0
+  },
+  "decode_options": {
+    "max_elements": 10000000,
+    "max_decoded_bytes": 134217728,
+    "block_elements": 262144
+  },
+  "qualification_groups": [
+    "transport_adversarial",
+    "hdf5_schema_guards",
+    "exact_identity_oracle",
+    "independent_sorted_join",
+    "compact_pipeline_offline_replay",
+    "bundle_admission_guards"
+  ],
+  "preregistration": "PROSPECTIVE_SCOPE.json",
+  "prospective_HTTP_supplement": "HTTP_TRANSPORT_SUPPLEMENT.json",
+  "logbook_rule": "Record engineering qualification only after every qualification group passes; real execution HOLD/failure never creates a scientific milestone or admits J3/P4/P6.",
+  "publication": "Public code, qualification counts, source metadata, hashes and hold summaries only; no real IDs, raw correspondence or array payloads.",
+  "next_execution_rule": "Fresh HEAD admission for all six exact remote source versions before any real identifiers are decoded; 21 selected dataset instances across nine source files. No whole-file or alternate-source fallback."
+}

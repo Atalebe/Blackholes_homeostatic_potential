@@ -1,0 +1,10 @@
+test_complete_pipeline_then_stopped_server_replay (test_compact_pipeline.CompactPipelineTests.test_complete_pipeline_then_stopped_server_replay) ... ok
+test_incomplete_offline_cache_never_supplies_zero_holes (test_compact_pipeline.CompactPipelineTests.test_incomplete_offline_cache_never_supplies_zero_holes) ... ok
+test_missing_cached_page_blocks_replay (test_compact_pipeline.CompactPipelineTests.test_missing_cached_page_blocks_replay) ... ok
+test_source_etag_change_blocks_uncached_range (test_compact_pipeline.CompactPipelineTests.test_source_etag_change_blocks_uncached_range) ... ok
+test_tampered_cached_page_blocks_replay (test_compact_pipeline.CompactPipelineTests.test_tampered_cached_page_blocks_replay) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.313s
+
+OK

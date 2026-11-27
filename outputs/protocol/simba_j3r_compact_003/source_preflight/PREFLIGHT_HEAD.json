@@ -1,0 +1,27 @@
+[
+  {
+    "snapshot": 39,
+    "role": "ordinary_CAESAR_catalogue",
+    "url": "https://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_039.hdf5",
+    "expected": {
+      "accept_ranges": "bytes",
+      "content_length": 842729013,
+      "etag": "\"323b0635-5ce665a35e9c0\"",
+      "last_modified": "Fri, 15 Oct 2021 16:04:39 GMT",
+      "required_datasets": [
+        "/galaxy_data/GroupID",
+        "/global_lists/galaxy_bhlist",
+        "/galaxy_data/lists/bhlist",
+        "/galaxy_data/bhlist_start",
+        "/galaxy_data/bhlist_end"
+      ],
+      "role": "ordinary_CAESAR_catalogue",
+      "snapshot": 39,
+      "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_039.hdf5"
+    },
+    "timestamp_utc": "2026-11-27T20:01:55.734234+00:00",
+    "error_type": "URLError",
+    "error": "<urlopen error timed out>",
+    "historical_validator_match": false
+  }
+]

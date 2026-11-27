@@ -1,0 +1,17 @@
+test_absent_failed_skipped_or_boolean_test_count_rejected (test_bundle_guards.BundleGuardTests.test_absent_failed_skipped_or_boolean_test_count_rejected) ... ok
+test_changed_result_identity_or_hash_rejected (test_bundle_guards.BundleGuardTests.test_changed_result_identity_or_hash_rejected) ... ok
+test_complete_qualification_and_reordered_history_accepted (test_bundle_guards.BundleGuardTests.test_complete_qualification_and_reordered_history_accepted) ... ok
+test_decode_option_drift_rejected (test_bundle_guards.BundleGuardTests.test_decode_option_drift_rejected) ... ok
+test_duplicate_local_products_rejected (test_bundle_guards.BundleGuardTests.test_duplicate_local_products_rejected) ... ok
+test_empty_duplicate_or_missing_contract_groups_rejected (test_bundle_guards.BundleGuardTests.test_empty_duplicate_or_missing_contract_groups_rejected) ... ok
+test_empty_or_partial_gate_sets_rejected (test_bundle_guards.BundleGuardTests.test_empty_or_partial_gate_sets_rejected) ... ok
+test_failed_publication_retains_logbook_and_rejects_success_result (test_bundle_guards.BundleGuardTests.test_failed_publication_retains_logbook_and_rejects_success_result) ... ok
+test_gate_promotion_and_release_receipt_tamper_rejected (test_bundle_guards.BundleGuardTests.test_gate_promotion_and_release_receipt_tamper_rejected) ... ok
+test_historical_source_version_and_frozen_release_rows_rejected (test_bundle_guards.BundleGuardTests.test_historical_source_version_and_frozen_release_rows_rejected) ... ok
+test_invalid_qualification_never_attempts_remote_head (test_bundle_guards.BundleGuardTests.test_invalid_qualification_never_attempts_remote_head) ... ok
+test_truncated_or_duplicate_remote_objects_rejected (test_bundle_guards.BundleGuardTests.test_truncated_or_duplicate_remote_objects_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.009s
+
+OK

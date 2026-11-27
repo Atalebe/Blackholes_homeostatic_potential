@@ -1,0 +1,51 @@
+test_all_nonfinite_rows_explicit_and_permitted (test_identity_oracle.IdentityOracleTests.test_all_nonfinite_rows_explicit_and_permitted) ... ok
+test_boolean_global_group (test_identity_oracle.IdentityOracleTests.test_boolean_global_group) ... ok
+test_boolean_group_id (test_identity_oracle.IdentityOracleTests.test_boolean_group_id) ... ok
+test_boolean_release_identifier (test_identity_oracle.IdentityOracleTests.test_boolean_release_identifier) ... ok
+test_bounds_boolean (test_identity_oracle.IdentityOracleTests.test_bounds_boolean) ... ok
+test_bounds_float (test_identity_oracle.IdentityOracleTests.test_bounds_float) ... ok
+test_bounds_wrong_count (test_identity_oracle.IdentityOracleTests.test_bounds_wrong_count) ... ok
+test_duplicate_group_id (test_identity_oracle.IdentityOracleTests.test_duplicate_group_id) ... ok
+test_duplicate_member_even_with_disjoint_slices (test_identity_oracle.IdentityOracleTests.test_duplicate_member_even_with_disjoint_slices) ... ok
+test_duplicate_release_identifier (test_identity_oracle.IdentityOracleTests.test_duplicate_release_identifier) ... ok
+test_duplicate_snapshot_identifier (test_identity_oracle.IdentityOracleTests.test_duplicate_snapshot_identifier) ... ok
+test_empty_galaxy_interval (test_identity_oracle.IdentityOracleTests.test_empty_galaxy_interval) ... ok
+test_exact_crosswalk_preserves_source_order_and_nonfinite (test_identity_oracle.IdentityOracleTests.test_exact_crosswalk_preserves_source_order_and_nonfinite) ... ok
+test_finite_unmatched_retained (test_identity_oracle.IdentityOracleTests.test_finite_unmatched_retained) ... ok
+test_fractional_release_identifier (test_identity_oracle.IdentityOracleTests.test_fractional_release_identifier) ... ok
+test_global_host_assignment_missing_from_serialized_list (test_identity_oracle.IdentityOracleTests.test_global_host_assignment_missing_from_serialized_list) ... ok
+test_global_length_long (test_identity_oracle.IdentityOracleTests.test_global_length_long) ... ok
+test_global_length_short (test_identity_oracle.IdentityOracleTests.test_global_length_short) ... ok
+test_input_values_are_not_modified (test_identity_oracle.IdentityOracleTests.test_input_values_are_not_modified) ... ok
+test_invalid_member_boolean (test_identity_oracle.IdentityOracleTests.test_invalid_member_boolean) ... ok
+test_invalid_member_out_of_range (test_identity_oracle.IdentityOracleTests.test_invalid_member_out_of_range) ... ok
+test_invalid_vector_no_implicit_iteration (test_identity_oracle.IdentityOracleTests.test_invalid_vector_no_implicit_iteration) ... ok
+test_maximum_uint64_exact_integer_join (test_identity_oracle.IdentityOracleTests.test_maximum_uint64_exact_integer_join) ... ok
+test_negative_finite_release_retained_unmatched (test_identity_oracle.IdentityOracleTests.test_negative_finite_release_retained_unmatched) ... ok
+test_negative_global_group_other_than_minus_one (test_identity_oracle.IdentityOracleTests.test_negative_global_group_other_than_minus_one) ... ok
+test_negative_group_id (test_identity_oracle.IdentityOracleTests.test_negative_group_id) ... ok
+test_no_galaxies_all_snapshot_bhs_unhosted (test_identity_oracle.IdentityOracleTests.test_no_galaxies_all_snapshot_bhs_unhosted) ... ok
+test_nonmonotone_galaxy_intervals (test_identity_oracle.IdentityOracleTests.test_nonmonotone_galaxy_intervals) ... ok
+test_out_of_range_bounds (test_identity_oracle.IdentityOracleTests.test_out_of_range_bounds) ... ok
+test_overlapping_intervals (test_identity_oracle.IdentityOracleTests.test_overlapping_intervals) ... ok
+test_random_valid_lookup_against_exhaustive_scanner (test_identity_oracle.IdentityOracleTests.test_random_valid_lookup_against_exhaustive_scanner) ... ok
+test_reversed_bounds (test_identity_oracle.IdentityOracleTests.test_reversed_bounds) ... ok
+test_safe_float_boundary (test_identity_oracle.IdentityOracleTests.test_safe_float_boundary) ... ok
+test_serialized_host_disagrees (test_identity_oracle.IdentityOracleTests.test_serialized_host_disagrees) ... ok
+test_serialized_member_declared_globally_unhosted (test_identity_oracle.IdentityOracleTests.test_serialized_member_declared_globally_unhosted) ... ok
+test_signed_zero_duplicate_normalizes_to_same_key (test_identity_oracle.IdentityOracleTests.test_signed_zero_duplicate_normalizes_to_same_key) ... ok
+test_signed_zero_single_valid (test_identity_oracle.IdentityOracleTests.test_signed_zero_single_valid) ... ok
+test_snapshot_boolean_is_not_integer (test_identity_oracle.IdentityOracleTests.test_snapshot_boolean_is_not_integer) ... ok
+test_snapshot_float_is_not_coerced (test_identity_oracle.IdentityOracleTests.test_snapshot_float_is_not_coerced) ... ok
+test_snapshot_negative_rejected (test_identity_oracle.IdentityOracleTests.test_snapshot_negative_rejected) ... ok
+test_snapshot_uint64_overflow_rejected (test_identity_oracle.IdentityOracleTests.test_snapshot_uint64_overflow_rejected) ... ok
+test_string_release_identifier (test_identity_oracle.IdentityOracleTests.test_string_release_identifier) ... ok
+test_uint64_above_signed_limit_is_retained (test_identity_oracle.IdentityOracleTests.test_uint64_above_signed_limit_is_retained) ... ok
+test_uncovered_flat_ordinal (test_identity_oracle.IdentityOracleTests.test_uncovered_flat_ordinal) ... ok
+test_unknown_global_group (test_identity_oracle.IdentityOracleTests.test_unknown_global_group) ... ok
+test_unsafe_float_boundary_rejected_without_rounding (test_identity_oracle.IdentityOracleTests.test_unsafe_float_boundary_rejected_without_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 0.019s
+
+OK

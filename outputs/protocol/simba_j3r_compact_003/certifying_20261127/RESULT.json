@@ -1,0 +1,159 @@
+{
+  "contract_sha256": "e3e313664e8010d5d93ad752aba932052e16813e32275f7e5cd77705299ffb81",
+  "gate_state": {
+    "J3R": "QUALIFIED_IMPLEMENTATION_NOT_EXECUTED_ON_REAL_IDENTIFIERS",
+    "J3_original": "HOLD",
+    "P2": "PASS_SCOPED",
+    "P3": "PASS_SCOPED",
+    "P4": "HOLD",
+    "P6": "HOLD"
+  },
+  "local_product_hashes": [
+    {
+      "bytes": 2365632,
+      "filename": "BH_Bondi_m100n1024_039.hdf5",
+      "rows": 8652,
+      "sha256": "31830daeb82bfe6c470831dbd20db21f8721d236159df4832188af44fc900de2",
+      "snapshot": 39
+    },
+    {
+      "bytes": 10001488,
+      "filename": "BH_Bondi_m100n1024_095.hdf5",
+      "rows": 36725,
+      "sha256": "53e018e15468631e9ec19a1adf1563a9111fab3a045d36228e44ef71ffc3c42f",
+      "snapshot": 95
+    },
+    {
+      "bytes": 15137936,
+      "filename": "BH_Bondi_m100n1024_151.hdf5",
+      "rows": 55609,
+      "sha256": "02f297f3e9d64ea33b9c65cf2b9e9f6be07c0dfcae5d91c0476edd6d90716e83",
+      "snapshot": 151
+    }
+  ],
+  "loopback_http_fixture_requests": true,
+  "next_step": "Fresh admission of all six exact remote source versions, then execute unchanged exact crosswalk with cache-only replay.",
+  "parent_source_hashes": {
+    "outputs/protocol/simba_real_data_diagnostic_001_audit0006_followthrough_001/source/evidence/FROZEN_NINE_OBJECTS.json": "ecf7e02218a7b8f08e1c1369bb5376e1b1af57c468a9eae0482277e762e5d3ca",
+    "outputs/protocol/simba_real_data_diagnostic_001_p4_j3_identifier_bridge_001/PREREGISTRATION_v1_0_0.json": "bd61d2c3106ec3b6f3dbf1a4f62b3e2fa5fb591217c62ee73b92669818a8df2e",
+    "outputs/protocol/simba_release_adoption_002/certifying_20261127/RESULT.json": "231bbf1dbef460998d0bbf0d9c3c16d1e1bb1151b66ac287b2100c018484d766"
+  },
+  "protected_state": {
+    "diff_sha256": "7f8623fc9d90fd96a11b0f28f8437327455c1c56ace649378ea51ab6a02fecf5",
+    "head": "979a44cda9a35b3f9ac7b421d7817929c0b9cb71",
+    "index_sha256": "c170f231d04c4950ce6ce977c6d39cdac93e15a1c9167c4e983555ebaa5ebc31",
+    "refs_sha256": "ee19cea7c28cc1d1284171b11f9e779fdb13b95fdd3e3268823ba426500e1baf",
+    "staged_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": " M paper/manuscript_snapshot/main.tex\n M src/obs/29_extract_manga_maps_features.py\n"
+  },
+  "provenance_limit": "Range checksums and extracted-array hashes do not authenticate unacquired full remote source files.",
+  "public_provider_requests_in_qualification": 0,
+  "qualification_gates": {
+    "bundle_admission_guards": "PASS",
+    "compact_pipeline_offline_replay": "PASS",
+    "exact_identity_oracle": "PASS",
+    "hdf5_schema_guards": "PASS",
+    "independent_sorted_join": "PASS",
+    "isolated_runtime_identity": "PASS",
+    "local_release_whole_file_revalidation": "PASS",
+    "protected_worktree_preservation": "PASS",
+    "source_scope_and_parent_custody": "PASS",
+    "transport_adversarial": "PASS"
+  },
+  "random_fabricated_crosschecks": 600,
+  "real_identifier_values_decoded": 0,
+  "real_model_fits": 0,
+  "real_other_scientific_values_decoded": 0,
+  "real_source_admission": {
+    "evidence": [
+      {
+        "file": "PREFLIGHT_HEAD.json",
+        "receipts": [
+          {
+            "error": "<urlopen error timed out>",
+            "error_type": "URLError",
+            "historical_validator_match": false,
+            "role": "ordinary_CAESAR_catalogue",
+            "snapshot": 39,
+            "timestamp_utc": "2026-11-27T20:01:55.734234+00:00",
+            "url": "https://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_039.hdf5"
+          }
+        ],
+        "requests": 1,
+        "sha256": "7d76a0bc92e3ebd065849ce64596762fdce596c96e146ff74bf1f590203120ca"
+      },
+      {
+        "file": "PREFLIGHT_HEAD_HTTP.json",
+        "receipts": [
+          {
+            "error": "<urlopen error timed out>",
+            "error_type": "URLError",
+            "historical_validator_match": false,
+            "role": "ordinary_CAESAR_catalogue",
+            "snapshot": 39,
+            "timestamp_utc": "2026-11-27T20:03:04.975166+00:00",
+            "url": "http://simba.roe.ac.uk/simdata/m100n1024/s50/catalogs/m100n1024_039.hdf5"
+          }
+        ],
+        "requests": 1,
+        "sha256": "809c2cfb74f7dce80b2954105c7f0e1365531065d7b96aa8c2ed89fa004a728a"
+      }
+    ],
+    "real_identifiers_decoded": 0,
+    "retry_performed_by_qualification": false,
+    "scope": "These bounded metadata attempts establish no source-array availability or crosswalk result.",
+    "status": "HOLD_SOURCE_METADATA_NOT_ADMITTED"
+  },
+  "schema": "bh.simba.j3r.qualification-result.v1",
+  "scientific_claim": "No real crosswalk or non-Markovian result.",
+  "source_manifest_sha256": "cd8d0ee03cd206b513a35ff2c23ae12934a95423e73bb3ef24d5ed4c8689c431",
+  "stage": "BH-SIMBA-J3R-003",
+  "status": "PASS_ENGINEERING_QUALIFICATION_REAL_SOURCE_TRANSPORT_HOLD",
+  "test_groups": {
+    "bundle_admission_guards": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 12,
+      "skips": 0,
+      "successful": true
+    },
+    "compact_pipeline_offline_replay": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 5,
+      "skips": 0,
+      "successful": true
+    },
+    "exact_identity_oracle": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 46,
+      "skips": 0,
+      "successful": true
+    },
+    "hdf5_schema_guards": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 15,
+      "skips": 0,
+      "successful": true
+    },
+    "independent_sorted_join": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 3,
+      "skips": 0,
+      "successful": true
+    },
+    "transport_adversarial": {
+      "errors": 0,
+      "failures": 0,
+      "methods_run": 36,
+      "skips": 0,
+      "successful": true
+    }
+  },
+  "test_methods_run": 117,
+  "timestamp_utc": "2026-11-27T20:23:02.302841+00:00",
+  "transport_limit": "Original public HTTP sources are unauthenticated; HTTPS metadata request also timed out."
+}

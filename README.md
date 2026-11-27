@@ -10,7 +10,7 @@ bh-homeostasis-manuscript-snapshot-2026-05-29-v2
 
 ## Active continuation
 
-The 27 November 2026 [black-hole continuation report](continuation/BLACK_HOLE_TAKEOVER_REPORT_2026-11-27.md) records recovered exact SIMBA product custody and scoped P2/P3 adoption. The identifier/host bridge and scientific-readiness gates remain HOLD. See the [current state and no-exit replay](continuation/README.md).
+The 27 November 2026 [compact identifier continuation](continuation/J3R_COMPACT_ROUTE_REPORT_2026-11-27.md) qualifies J3R with 10 gates, 117 test methods and 600 randomized fabricated cross-checks. Real source admission remains HOLD after bounded metadata timeouts; original J3, P4 and P6 remain HOLD. The earlier scoped P2/P3 adoption remains in force. See the [current state and no-exit replay](continuation/README.md).
 
 ## Scope of the archived snapshot
 

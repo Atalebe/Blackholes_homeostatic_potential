@@ -1,0 +1,71 @@
+{
+  "stage": "BH-SIMBA-J3R-003",
+  "kind": "prospective_identifier_only_compact_source_route",
+  "date": "2026-11-27",
+  "base_commit": "979a44cda9a35b3f9ac7b421d7817929c0b9cb71",
+  "purpose": "Test the unchanged exact ID-to-host algorithm using complete allowlisted identifier datasets obtained through version-bound remote byte ranges.",
+  "relation_to_prior": "Original J3 complete-file custody contract is preserved and remains HOLD; J3R records a distinct partial-source provenance claim. P4/P6 require separate adjudication.",
+  "snapshots": [
+    39,
+    95,
+    151
+  ],
+  "local_bondi_full_hashes_required": true,
+  "remote_sources": "Exactly the three snapshot and three ordinary CAESAR URLs in the retained nine-object inventory.",
+  "network": {
+    "preflight_methods": [
+      "HEAD"
+    ],
+    "head_per_url": 1,
+    "scheme": "Prefer verified HTTPS on same host and identical paths; record exact initial/final URL. No automatic redirects or insecure TLS override.",
+    "historical_ETag_size_last_modified_must_match": true,
+    "identifier_read_before_all_preflight": false,
+    "range_protocol": "Strong If-Match plus Range; require206 exact ETag, Content-Range, Content-Length and identity encoding; reject full200, weak/missing/changing validators, redirects, errors and oversized or truncated bodies.",
+    "retry_on_failure": false,
+    "max_requests_per_object": 512,
+    "max_fetched_bytes_per_object": 67108864,
+    "max_total_fetched_bytes": 402653184,
+    "page_bytes": 65536
+  },
+  "allowlisted_datasets": {
+    "BH_Bondi": [
+      "/ID"
+    ],
+    "snapshot": [
+      "/PartType5/ParticleIDs"
+    ],
+    "CAESAR": [
+      "/galaxy_data/GroupID",
+      "/global_lists/galaxy_bhlist",
+      "/galaxy_data/lists/bhlist",
+      "/galaxy_data/bhlist_start",
+      "/galaxy_data/bhlist_end"
+    ]
+  },
+  "hdf5_guardrails": [
+    "Hard links only on every traversed path component",
+    "No external storage, virtual datasets, variable-length/object/reference dtype, executable filter plugins, or non-allowlisted dataset decoding",
+    "Read full declared 1D datasets; verify native shapes/dtypes/ordinal coverage",
+    "All identifiers normalized losslessly; released finite float IDs restricted to safe exact integer domain",
+    "Keep nonfinite/unmatched rows and fail ambiguous exact matches; no approximate matching"
+  ],
+  "provenance": [
+    "Save every fetched byte range with offset,length,SHA256 and source version tuple",
+    "Offline replay fails on any uncached read; no zero-filled sparse holes",
+    "Hash complete extracted dataset bytes and schema; explicitly NOT complete source file hashes",
+    "Check pre/post source validators; metadata and ID capture in single version-bound session",
+    "Private crosswalk/raw IDs remain local; publish counts, code, sanitized receipts and failures only"
+  ],
+  "qualification": [
+    "Adversarial local HTTP server fixtures",
+    "HDF5 fabricated link/layout/dtype/missing/coverage cases",
+    "Independent exact identity/membership oracle",
+    "Online fixture extraction equals offline replay and original local fixture"
+  ],
+  "workflow": [
+    "No-exit bundle; source/contract pinned before real acquisition",
+    "Failures retain diagnostic artifacts, with no accepted logbook or Git commit until software qualification repaired",
+    "A scientifically negative join after technically sound execution is retained as HOLD, never repaired by altering IDs or sample",
+    "No model fitting, HRSM construction, rate values, masses, positions or epoch arrays decoded"
+  ]
+}

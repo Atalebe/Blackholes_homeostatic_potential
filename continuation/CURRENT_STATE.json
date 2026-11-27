@@ -1,20 +1,46 @@
 {
+  "J3R_implementation": "QUALIFIED_IMPLEMENTATION_NOT_EXECUTED_ON_REAL_IDENTIFIERS",
   "authoritative_result": {
+    "path": "outputs/protocol/simba_j3r_compact_003/certifying_20261127/RESULT.json",
+    "sha256": "f0d4e6e88396df4737b8d86e253d5a64cbd73c6bef7d5cb9dcb006d9b1af319f"
+  },
+  "base_commit": "979a44cda9a35b3f9ac7b421d7817929c0b9cb71",
+  "current_implementation_scope": {
+    "real_identifiers_decoded": 0,
+    "selected_dataset_instances": 21,
+    "snapshots": [
+      39,
+      95,
+      151
+    ],
+    "source_files": 9
+  },
+  "current_report": "continuation/J3R_COMPACT_ROUTE_REPORT_2026-11-27.md",
+  "date": "2026-11-27",
+  "field_authority_result": {
     "path": "outputs/protocol/simba_release_adoption_002/certifying_20261127/RESULT.json",
     "sha256": "231bbf1dbef460998d0bbf0d9c3c16d1e1bb1151b66ac287b2100c018484d766"
   },
-  "base_commit": "1d94e1dbe9ea6239fc0345435fe54ce323706ec1",
-  "current_report": "continuation/BLACK_HOLE_TAKEOVER_REPORT_2026-11-27.md",
-  "date": "2026-11-27",
   "historical_adjudications_preserved": true,
   "independent_review": {
-    "path": "outputs/protocol/simba_release_adoption_002/certifying_20261127/INDEPENDENT_REVIEW.json",
-    "sha256": "fe9c22365f5377d0b8556dc9dd354d3c3ffa30f848e95451d679d5a9c775f8ea"
+    "kind": "Parallel code review plus pinned-runtime bundled qualification",
+    "path": "outputs/protocol/simba_j3r_compact_003/REVIEW.json",
+    "sha256": "b897701b397ac83e9520d5bd7a673d4ef9ab1b5eea1bc9f7e0454005852b493d"
   },
-  "next_gate": "J3 exact identifier-only host bridge after qualified source custody",
+  "logbook_entry": 2,
+  "next_gate": "Fresh admission of all six frozen remote source versions; then compact exact crosswalk and offline replay",
+  "original_J3_contract_preserved": true,
   "original_rules_unchanged": true,
   "private_correspondence_published": false,
-  "report_sha256": "9a0e5dd9e1fd82501cdd51b41abdc6149e984206c8063f25abf2ecb359debabc",
+  "qualification": {
+    "errors": 0,
+    "failures": 0,
+    "gates": 10,
+    "random_fabricated_datasets": 600,
+    "skips": 0,
+    "test_methods": 117
+  },
+  "report_sha256": "00b3781ca6ab26196141f32a0b6e7a806d08265930990cae36197ec974999f1a",
   "schema": "bh.simba.current-continuation-state.v1",
   "scientific_memory_claim": "NOT_TESTED_BY_THIS_STAGE",
   "scope": {
@@ -34,10 +60,11 @@
     "P4": "HOLD",
     "P6": "HOLD"
   },
-  "stage": "BH-SIMBA-RELEASE-ADOPTION-002",
+  "source_admission": "HOLD_SOURCE_METADATA_NOT_ADMITTED",
+  "stage": "BH-SIMBA-J3R-003",
   "windows_verification": {
-    "path": "outputs/protocol/simba_release_adoption_002/windows_review_31315_17698/RESULT.json",
-    "sha256": "b14f0e33393b918bf09720c591498242c2df8f8e37557a9380e6180cb88cfb71",
-    "status": "PASS_EXACT_RELEASE_RECOVERED_SCOPED_P2_P3_ADOPTED_J3_P4_P6_HOLD"
+    "path": "outputs/protocol/simba_j3r_compact_003/windows_review_5238_21087/RESULT.json",
+    "sha256": "33ddfdc115d7de0beae865859f7542a52d3bd96168893efd5f86c9169c12d531",
+    "status": "PASS_ENGINEERING_QUALIFICATION_REAL_SOURCE_TRANSPORT_HOLD"
   }
 }

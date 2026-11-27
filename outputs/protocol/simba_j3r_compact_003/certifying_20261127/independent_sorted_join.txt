@@ -1,0 +1,8 @@
+test_200_random_complete_custody_fixtures (test_sorted_join.SortedJoinTests.test_200_random_complete_custody_fixtures) ... ok
+test_known_ordinals_nonordinal_groups_and_nonfinite (test_sorted_join.SortedJoinTests.test_known_ordinals_nonordinal_groups_and_nonfinite) ... ok
+test_unsafe_or_ambiguous_inputs_both_hold (test_sorted_join.SortedJoinTests.test_unsafe_or_ambiguous_inputs_both_hold) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.014s
+
+OK

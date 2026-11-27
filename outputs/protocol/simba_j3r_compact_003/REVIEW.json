@@ -1,0 +1,52 @@
+{
+  "certifying_result_sha256": "f0d4e6e88396df4737b8d86e253d5a64cbd73c6bef7d5cb9dcb006d9b1af319f",
+  "disposition": "ENGINEERING_QUALIFIED_REAL_SOURCE_HOLD",
+  "limits": [
+    "Future real HDF5 source layout and source availability remain unproven",
+    "Direct Python invocation has no hard wall bound; use the documented 600-second no-exit launcher",
+    "HTTP range/source receipts do not cryptographically authenticate unacquired complete remote files",
+    "Original J3/P4/P6 remain HOLD; no non-Markovian memory inference"
+  ],
+  "no_exit_windows_prompt_observed": true,
+  "qualification": {
+    "errors": 0,
+    "failures": 0,
+    "gates": 10,
+    "random_fabricated_datasets": 600,
+    "skips": 0,
+    "test_methods": 117
+  },
+  "real_identifiers_decoded": 0,
+  "real_source_requests_after_original_two_preflights": 0,
+  "repaired_findings": [
+    {
+      "finding": "Sorted implementation accepted group identifiers outside uint64",
+      "repair": "Require 0 <= GroupID < 2**64 and -1 <= global host ID < 2**64; retain adverse fixture"
+    },
+    {
+      "finding": "Logical vector budget alone did not bound decompressed HDF5 chunk size",
+      "repair": "Validate declared uncompressed chunk bytes before dataset reads; retain oversized-chunk fixture"
+    },
+    {
+      "finding": "Execution admission needed exact proof completeness and frozen source agreement",
+      "repair": "Require all ten gates and six successful groups, complete manifests, runtime identity, all nine historical objects and pre/post custody checks"
+    },
+    {
+      "finding": "Publication failure must not retain accepted result or alter the prior logbook",
+      "repair": "Invalidate pending success result, preserve prior logbook, test failure path"
+    }
+  ],
+  "review_kind": "Parallel code review plus pinned-runtime bundled qualification",
+  "reviewed_modules": {
+    "hdf5_guard.py": "8035b8c6ddfd06e22144a2a0383361828f42cfc1b35164278651398bd47396e7",
+    "identity_oracle.py": "dbeb3038a58a898cc2b4f61296fc46ab0ec165274b5e40b374567993a7a3e4cb",
+    "j3r_bundle.py": "c6dd3f2fac7cb389c7e5dad23dfa2662331dca97ed277678b6edc5ea7a5f7016",
+    "range_transport.py": "15f337aeadf36557c15b1b06cd594006d6957954abfc45ee537c9577fc8cff8d",
+    "sorted_join.py": "b4da52810391b59ee7a45a97c4650bacd1013c09bbb4a226b9b758c9e3ad5480"
+  },
+  "scientific_model_fits": 0,
+  "source_manifest_sha256": "cd8d0ee03cd206b513a35ff2c23ae12934a95423e73bb3ef24d5ed4c8689c431",
+  "stage": "BH-SIMBA-J3R-003",
+  "timestamp_utc": "2026-11-27T20:26:27.106991+00:00",
+  "windows_result_sha256": "33ddfdc115d7de0beae865859f7542a52d3bd96168893efd5f86c9169c12d531"
+}

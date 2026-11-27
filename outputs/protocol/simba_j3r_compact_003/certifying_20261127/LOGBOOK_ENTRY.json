@@ -1,0 +1,21 @@
+{
+  "entry": 2,
+  "external_blocker": "Source HEAD requests timed out; real acquisition not admitted",
+  "failures": [],
+  "kind": "engineering_qualification",
+  "methods": "Loopback adversarial HTTP fixtures, HDF5 schema guards, complete-array coverage, dictionary and sorted-search comparison",
+  "next_steps": "Fresh admission of all six exact remote source versions, then execute unchanged exact crosswalk with cache-only replay.",
+  "remaining_limits": [
+    "No real identifiers decoded",
+    "Original J3/P4/P6 HOLD"
+  ],
+  "result_sha256": "f0d4e6e88396df4737b8d86e253d5a64cbd73c6bef7d5cb9dcb006d9b1af319f",
+  "results": {
+    "qualification_gates": 10,
+    "random_fabricated_crosschecks": 600,
+    "test_methods": 117
+  },
+  "stage": "BH-SIMBA-J3R-003",
+  "timestamp_utc": "2026-11-27T20:23:02.302841+00:00",
+  "what_was_tested": "Compact version-bound HDF5 identifier transport, offline replay and exact identity/host join"
+}

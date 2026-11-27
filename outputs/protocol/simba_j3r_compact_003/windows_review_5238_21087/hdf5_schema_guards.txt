@@ -1,0 +1,20 @@
+test_chunk_resource_limit_before_decode (test_hdf5_guard.HDF5GuardTests.test_chunk_resource_limit_before_decode) ... ok
+test_chunked_compressed_coverage_and_replay (test_hdf5_guard.HDF5GuardTests.test_chunked_compressed_coverage_and_replay) ... ok
+test_contiguous_big_endian_unsigned_full_coverage (test_hdf5_guard.HDF5GuardTests.test_contiguous_big_endian_unsigned_full_coverage) ... ok
+test_empty_membership_vectors_allowed (test_hdf5_guard.HDF5GuardTests.test_empty_membership_vectors_allowed) ... ok
+test_external_link_rejected (test_hdf5_guard.HDF5GuardTests.test_external_link_rejected) ... ok
+test_external_storage_rejected_before_read (test_hdf5_guard.HDF5GuardTests.test_external_storage_rejected_before_read) ... ok
+test_invalid_dtypes (test_hdf5_guard.HDF5GuardTests.test_invalid_dtypes) ... ok
+test_missing_dataset_rejected (test_hdf5_guard.HDF5GuardTests.test_missing_dataset_rejected) ... ok
+test_non_allowlisted_scientific_field_rejected (test_hdf5_guard.HDF5GuardTests.test_non_allowlisted_scientific_field_rejected) ... ok
+test_nonvector_rejected (test_hdf5_guard.HDF5GuardTests.test_nonvector_rejected) ... ok
+test_release_float_bits_and_nonfinite_preserved (test_hdf5_guard.HDF5GuardTests.test_release_float_bits_and_nonfinite_preserved) ... ok
+test_resource_limit_before_decode (test_hdf5_guard.HDF5GuardTests.test_resource_limit_before_decode) ... ok
+test_soft_link_ancestor_rejected (test_hdf5_guard.HDF5GuardTests.test_soft_link_ancestor_rejected) ... ok
+test_soft_link_leaf_rejected (test_hdf5_guard.HDF5GuardTests.test_soft_link_leaf_rejected) ... ok
+test_virtual_dataset_rejected (test_hdf5_guard.HDF5GuardTests.test_virtual_dataset_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.021s
+
+OK
